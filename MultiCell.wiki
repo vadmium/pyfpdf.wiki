@@ -4,7 +4,7 @@
 == !MultiCell ==
 
 {{{
-MultiCell(w: float, h: float, txt: str [, border [, align: str [, fill: bool]]])
+MultiCell(w: float, h: float, txt: str, border=0, align: str = 'J', fill: bool = 0)
 }}}
 
 === Description ===
