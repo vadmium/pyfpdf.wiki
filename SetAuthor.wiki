@@ -3,7 +3,7 @@
 
 == !SetAutor ==
 {{{
-SetAutor(title, isUTF8=False)
+SetAutor(autor, isUTF8=False)
 }}}
 === Description ===
 
