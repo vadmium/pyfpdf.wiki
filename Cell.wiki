@@ -55,6 +55,7 @@ pdf.SetFont('Arial','B',16)
 pdf.Cell(80)
 # Centered text in a framed 20*10 mm cell and line break
 pdf.Cell(20,10,'Title',1,1,'C')
+}}}
 
 === See also ===
 
