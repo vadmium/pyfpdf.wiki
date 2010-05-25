@@ -1,0 +1,13 @@
+#summary page number
+#labels Documentation
+
+== !PageNo ==
+
+
+=== Description ===
+
+Returns the current page number.
+
+=== See also ===
+
+AliasNbPages().
