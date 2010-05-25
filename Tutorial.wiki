@@ -47,7 +47,7 @@ To add a new cell next to it with centered text and go to the next line, we woul
 pdf.Cell(60,10,'Powered by FPDF.',0,1,'C')
 }}}
 
-*Remark*: the line break can also be done with Ln(). This method allows to specify in addition the height of the break. 
+*Remark*: the line break can also be done with [Ln](). This method allows to specify in addition the height of the break. 
 
 Finally, the document is closed and sent to the browser with [Output](). We could have saved it in a file by passing the desired file name. 
 
