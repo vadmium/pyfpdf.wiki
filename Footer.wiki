@@ -12,7 +12,7 @@
 This method is used to render the page footer. It is automatically called by AddPage() and Close() and should not be called directly by the application. The implementation in FPDF is empty, so you have to subclass it and override the method if you want a specific processing.
 
 === Example ===
-
+{{{
 class PDF(FPDF):
   def Footer(this):
     # Go to 1.5 cm from bottom
