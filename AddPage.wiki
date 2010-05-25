@@ -1,7 +1,7 @@
 #summary add a new page
 #labels Documentation
 
-== AddPage ==
+== !AddPage ==
 
 {{{
 def AddPage(this, orientation=''):
@@ -33,4 +33,4 @@ format:
 
 === See also ===
 
-FPDF(), Header(), Footer(), SetMargins().
+[FPDF](), [Header](), [Footer](), SetMargins().
