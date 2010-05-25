@@ -10,7 +10,8 @@
 === Description ===
 
 This is the class constructor. It allows to set up the page format, the orientation and the unit of measure used in all methods (except for font sizes).
-Parameters
+
+=== Parameters ===
 
 orientation:
  Default page orientation. Possible values are (case insensitive):
