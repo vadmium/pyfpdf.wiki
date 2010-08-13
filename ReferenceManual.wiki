@@ -1,6 +1,8 @@
 #summary Documentation of FPDF methods.
 #labels Featured,Phase-Support
 
+*Important*: original FPDF (PHP) naming convention is !CamelCase. This library uses [http://www.python.org/dev/peps/pep-0008/ PEP8] lower_case_with_underscores recommendation.
+
 = PyFPDF 1.6 Reference Manual =
 
  * AcceptPageBreak - accept or not automatic page break
