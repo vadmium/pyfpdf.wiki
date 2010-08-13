@@ -3,7 +3,7 @@
 
 == !SetAutor ==
 {{{
-SetAutor(autor, isUTF8=False)
+fpdf.set_autor(autor, isUTF8=False)
 }}}
 === Description ===
 
@@ -19,4 +19,4 @@ isUTF8:
 
 === See also ===
 
-SetTitle(), SetCreator(), SetKeywords(), SetSubject().
+SetTitle, SetCreator, SetKeywords, SetSubject.

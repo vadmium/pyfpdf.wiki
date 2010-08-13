@@ -4,7 +4,7 @@
 == FPDF ==
 
 {{{
- def __init__(this, orientation='P',unit='mm',format='A4'):
+fpdf = FPDF(orientation='P',unit='mm',format='A4')
 }}}
 
 === Description ===

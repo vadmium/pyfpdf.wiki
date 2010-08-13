@@ -4,17 +4,17 @@
 == !SetFont ==
 
 {{{
-def SetFont(this, family,style='',size=0):
+fpdf.set_font(family,style='',size=0)
 }}}
 
 === Description ===
 
 Sets the font used to print character strings. It is mandatory to call this method at least once before printing text or the resulting document would not be valid. 
-The font can be either a standard one or a font added via the AddFont() method. Standard fonts use Windows encoding cp1252 (Western Europe). 
+The font can be either a standard one or a font added via the AddFont method. Standard fonts use Windows encoding cp1252 (Western Europe). 
 
 The method can be called before the first page is created and the font is retained from page to page. 
 
-If you just wish to change the current font size, it is simpler to call SetFontSize(). 
+If you just wish to change the current font size, it is simpler to call SetFontSize. 
 
 *Note*: the font metric files must be accessible. They are searched successively in:
 
@@ -64,4 +64,4 @@ pdf.SetFont('Times','BIU')
 
 === See also ===
 
-AddFont(), SetFontSize(), [Cell](), MultiCell(), [Write]().
+AddFont, SetFontSize, [Cell], MultiCell, [Write].

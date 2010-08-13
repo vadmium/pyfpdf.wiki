@@ -4,7 +4,7 @@
 == !MultiCell ==
 
 {{{
-MultiCell(w: float, h: float, txt: str, border=0, align: str = 'J', fill: bool = 0)
+fpdf.multi_cell(w: float, h: float, txt: str, border=0, align: str = 'J', fill: bool = 0)
 }}}
 
 === Description ===
@@ -41,4 +41,4 @@ fill
 
 === See also ===
 
-SetFont(), SetDrawColor(), SetFillColor(), SetTextColor(), SetLineWidth(), [Cell](), [Write](), SetAutoPageBreak().
+SetFont, SetDrawColor, SetFillColor, SetTextColor, SetLineWidth, [Cell], [Write], SetAutoPageBreak.

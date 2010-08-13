@@ -4,7 +4,7 @@
 == !SetAutoPageBreak ==
 
 {{{
-    def SetAutoPageBreak(this, auto,margin=0):
+fpdf.set_auto_page_break(auto,margin=0)
 }}}
 
 === Description ===
@@ -20,4 +20,4 @@ margin:
 
 === See also ===
 
-[Cell](), MultiCell(), AcceptPageBreak().
+[Cell], MultiCell, AcceptPageBreak.

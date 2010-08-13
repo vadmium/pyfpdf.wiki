@@ -4,7 +4,7 @@
 == !SetMargins ==
 
 {{{
-def SetMargins(this, left,top,right=-1):
+fpdf.set_margins(left,top,right=-1)
 }}}
 
 === Description ===
@@ -22,4 +22,4 @@ right:
 
 === See also ===
 
-SetLeftMargin(), SetTopMargin(), SetRightMargin(), SetAutoPageBreak().
+SetLeftMargin, SetTopMargin, SetRightMargin, SetAutoPageBreak.

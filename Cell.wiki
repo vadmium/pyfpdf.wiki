@@ -4,7 +4,7 @@
 == Cell ==
 
 {{{
-def Cell(this, w,h=0,txt='',border=0,ln=0,align='',fill=0,link=''):
+fpdf.cell(w,h=0,txt='',border=0,ln=0,align='',fill=0,link='')
 }}}
 
 === Description ===
@@ -50,13 +50,13 @@ link:
 
 {{{
 # Set font
-pdf.SetFont('Arial','B',16)
+pdf.set_font('Arial','B',16)
 # Move to 8 cm to the right
-pdf.Cell(80)
+pdf.cell(80)
 # Centered text in a framed 20*10 mm cell and line break
-pdf.Cell(20,10,'Title',1,1,'C')
+pdf.cell(20,10,'Title',1,1,'C')
 }}}
 
 === See also ===
 
-SetFont(), SetDrawColor(), SetFillColor(), SetTextColor(), SetLineWidth(), AddLink(), Ln(), MultiCell(), Write(), SetAutoPageBreak().
+SetFont, SetDrawColor, SetFillColor, SetTextColor, SetLineWidth, AddLink, [Ln], MultiCell, [Write], SetAutoPageBreak.

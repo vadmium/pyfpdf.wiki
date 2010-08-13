@@ -3,7 +3,7 @@
 
 == Text ==
 {{{
-Text(x, y, txt)
+fpdf.text(x, y, txt)
 }}}
 === Description ===
 
@@ -20,4 +20,4 @@ txt:
 
 === See also ===
 
-SetFont(), SetTextColor(), [Cell](), MultiCell(), [Write]().
+SetFont, SetTextColor, [Cell], MultiCell, [Write].

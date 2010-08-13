@@ -4,7 +4,7 @@
 == GetStringWidth ==
 
 {{{
-    def GetStringWidth(this, s):
+self.get_string_width(s)
 }}}
 
 === Description ===

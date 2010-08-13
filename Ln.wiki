@@ -4,7 +4,7 @@
 == Ln ==
 
 {{{
- def Ln(this, h=''):
+fpdf.ln(h='')
 }}}
 
 === Description ===
@@ -19,4 +19,4 @@ h:
 
 === See also ===
 
-[Cell]().
+[Cell].

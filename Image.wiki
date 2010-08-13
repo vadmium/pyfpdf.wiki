@@ -4,7 +4,7 @@
 == Image ==
 
 {{{
-    def Image(this, name,x,y,w=0,h=0,type='',link=''):
+fpdf.mage(name,x,y,w=0,h=0,type='',link='')
 }}}
 
 === Description ===
@@ -56,4 +56,4 @@ link:
 
 === See also ===
 
-AddLink().
+AddLink.

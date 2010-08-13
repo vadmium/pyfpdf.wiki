@@ -3,6 +3,7 @@
 
 == AliasNbPages ==
 
+fpdf.alias_nb_pages()
 
 === Description ===
 
@@ -16,19 +17,19 @@ alias:
 === Example ===
 {{{
 class PDF(FPDF):
-  def Footer(this):
+  def footer(this):
     # Go to 1.5 cm from bottom
-    this.SetY(-15)
+    this.set_y(-15)
     # Select Arial italic 8
-    this.SetFont('Arial','I',8)
+    this.set_font('Arial','I',8)
     # Print current and total page numbers
-    this.Cell(0,10,'Page %s' % this.PageNo() + '/{nb}',0,0,'C')
+    this.cell(0,10,'Page %s' % this.PageNo() + '/{nb}',0,0,'C')
 
 pdf=PDF()
-pdf.AliasNbPages()
+pdf.alias_nb_pages()
 
 }}}
 
 === See also ===
 
-PageNo(), [Footer]().
+PageNo, [Footer].

@@ -2,7 +2,9 @@
 #labels Documentation
 
 == SetY ==
-
+{{{
+fpdf.sety(y)
+}}}
 === Description ===
 
 Moves the current abscissa back to the left margin and sets the ordinate. If the passed value is negative, it is relative to the bottom of the page.
@@ -14,4 +16,4 @@ y:
 
 === See also ===
 
-[GetX](), [GetY](), [SetX](), [SetXY]().
+[GetX], [GetY], [SetX], [SetXY].
