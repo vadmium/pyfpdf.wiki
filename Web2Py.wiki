@@ -132,7 +132,7 @@ def listing():
 
 = Sample Templating Engine =
 
-PyFPDF and web2py can be used to make templates like invoices, badges, certificates, etc.:
+PyFPDF and web2py can be used to make PDF documents using templates like invoices, badges, certificates, etc.:
 
 Sample: [http://pyfpdf.googlecode.com/files/invoice.pdf invoice.pdf]
 
