@@ -15,7 +15,7 @@ Template is used like a dict, setting it items values.
 
 Elements have the following properties (columns in a CSV, fields in a database):
 
- * name: 
+ * name: placeholder identification
  * type: 'T': texts, 'L': lines, 'I': images, 'B': boxes, 'BC': barcodes
  * x1, y1, x2, y2: top-left, bottom-right coordinates (in mm)
  * font: ie "Arial"
