@@ -9,6 +9,11 @@ If you use [http://www.web2py.com web2py], you can make complex reports that can
 
 Also, using web2py DAL, you can easily set up a templating engine for PDF documents. See [Templates] for more information.
 
+The following examples are packaged in a ready to run application:
+[http://pyfpdf.googlecode.com/files/web2py.app.fpdf.w2p web2py.app.fpdf.w2p]
+
+Currently, you need to download the latest versión [http://pyfpdf.googlecode.com/files/pyfpdf-1.54b.zip pyfpdf] and uncompress it in the `web2py, gluon, contrib` folder.
+
 = Sample Report =
 
 You could make a "professional looking" report just using web2py HTML helpers, mixin headers, logos, charts, text and tables.
