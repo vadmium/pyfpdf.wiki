@@ -9,9 +9,9 @@ See [http://code.google.com/p/pyfpdf/ Project Home] for an overall introduction.
 
 = ¿What is FPDF? =
 
-FPDF (and PyFPDF) is a library with low level primitives to easily generate PDF document. This is similar to ReportLab's graphics canvas, but with some methods to output "fluid" cells ("flowables" that can span multiple rows, pages, tables, columns, etc.), it has several methods ("hooks") that can be redefined, to fine-control headers, footers, etc.
+[http://www.fpdf.org FPDF] (and PyFPDF) is a library with low level primitives to easily generate PDF document. This is similar to ReportLab's graphics canvas, but with some methods to output "fluid" cells ("flowables" that can span multiple rows, pages, tables, columns, etc.), it has several methods ("hooks") that can be redefined, to fine-control headers, footers, etc.
 
-Originally developed in PHP several years ago, it has been ported to many programming languages, including ASP, C++, Java, Pl/SQL, Ruby, Visual Basic, and of course, Python.
+Originally developed in PHP several years ago (as a free alternative to propietary C libraries), it has been ported to many programming languages, including ASP, C++, Java, Pl/SQL, Ruby, Visual Basic, and of course, Python.
 
 For more information see: http://www.fpdf.org/en/links.php
 
@@ -19,8 +19,9 @@ For more information see: http://www.fpdf.org/en/links.php
 
 This library is not a:
  * charts or widgets library (you can import PNG or JPG images, use PIL or any other library, or draw the figures yourself, see examples)
- * "flexible page layout engine" like Reportlabs PLATYPUS (but can do columns, chapters, etc., see [Tutorial])
- * XML /object definition language like Jasper Reports, Geraldo Reports or similar (look at [WriteHTML] for simple HTML reports and [Templates] for fill-in-the-blank documents)
+ * "flexible page layout engine" like [http://www.reportlab.com/software/opensource/ Reportlab] PLATYPUS (but can do columns, chapters, etc., see [Tutorial])
+ * XML /object definition language like [http://www.geraldoreports.org/ Geraldo Reports], Jasper Reports or similar (look at [WriteHTML] for simple HTML reports and [Templates] for fill-in-the-blank documents)
+ * PDF text extractor/conversor, spltiter or similar. Look at [http://pybrary.net/pyPdf/ pyPdf]
 
 = ¿How does this library compares to ...? =
 
