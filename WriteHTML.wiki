@@ -1,5 +1,5 @@
 #summary simple HTML rendering for reports
-#labels Featured,Phase-Deploy
+#labels Featured,Phase-Support
 
 = Introduction =
 
@@ -8,6 +8,8 @@ PyFPDF now supports basic HTML, mainly intended to write reports from web framew
 It understands a limited subset of the HTML language, and it doesn't support advanced features nor CSS (look below).
 
 HTMLMixin could be used along with FPDF class to implement this functionality (see the example).
+
+Sample: [http://pyfpdf.googlecode.com/files/html.pdf html.pdf]
 
 = Details =
 
@@ -31,8 +33,6 @@ HTML tags and attributes supported:
 = Example =
 
 {{{
-#!python
-
 html = """
 <H1 align="center">html2fpdf</H1>
 <h2>Basic usage</h2>
@@ -70,4 +70,4 @@ pdf.write_html(html)
 pdf.output('html.pdf','F')
 }}}
 
-See html.py for a complete example.
+See html.py for a complete example
