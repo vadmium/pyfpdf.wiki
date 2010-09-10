@@ -5,6 +5,8 @@
 
 Apologies in advance: Spanish is our main language, so there may be errors or inaccuracies with our written English.  
 
+See [http://code.google.com/p/pyfpdf/ Project Home] for an overall introduction.
+
 = ¿What is FPDF? =
 
 FPDF (and PyFPDF) is a library with low level primitives to easily generate PDF document. This is similar to ReportLab's graphics canvas, but with some methods to output "fluid" cells ("flowables" that can span multiple rows, pages, tables, columns, etc.), it has several methods ("hooks") that can be redefined, to fine-control headers, footers, etc.
