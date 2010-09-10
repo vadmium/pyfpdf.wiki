@@ -95,3 +95,19 @@ Yes, if you use web2py, you can make simple HTML reports that can be viewed in a
 Also, using web2py DAL, you can easily set up a templating engine for PDF documents.
 
 Look at Web2Py for examples
+
+= ¿What is the development status of this library? =
+
+This library has more than 4 years since the initial port from PHP, but some code is in early development stages.
+Some other code is unported yet (mainly UTF-8 support and some advanced features), but PHP examples are available, so migration is trivial.
+
+Said that, a former version is working successfully and is commercially supported since late 2008 for AFIP (Argentina IRS) electronic invoices templates, in several environments (linux, windows, etc.). 
+
+It was originally included in [http://code.google.com/p/pyafipws/wiki/ProjectSummary PyRece], with over 1000 downloads to date.
+
+For further information see:
+ * http://www.pyafipws.com.ar/
+ * http://code.google.com/p/pyafipws/
+ * http://groups.google.com/group/pyafipws 
+
+In contrast, WriteHTML support was recently released, so it must be considered in alpha state. 
