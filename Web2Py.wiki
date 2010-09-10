@@ -16,7 +16,7 @@ Currently, you need to download the latest versión [http://pyfpdf.googlecode.co
 
 = Sample Report =
 
-You could make a "professional looking" report just using web2py HTML helpers, mixin headers, logos, charts, text and tables.
+You could make a "professional looking" bussiness report just using web2py HTML helpers, mixin headers, logos, charts, text and tables.
 
 Te main advantage of this method is that the same report can be rendered in a HTML view, or can be downloaded as PDF, with a minimal effort:
 
