@@ -15,6 +15,7 @@ You could make a "professional looking" report just using web2py HTML helpers, m
 
 Te main advantage of this method is that the same report can be rendered in a HTML view, or can be downloaded as PDF, with a minimal effort:
 
+Sample: [http://pyfpdf.googlecode.com/files/report.pdf report.pdf]
 {{{
 def report():
     response.title = "web2py sample report"
@@ -68,6 +69,7 @@ def report():
 
 Also, you can make nice tables that automatically spreads over several pages, with header/footers, column/row highlight, etc., in a very pythonic way:
 
+Sample: [http://pyfpdf.googlecode.com/files/listing.pdf listing.pdf]
 {{{
 def listing():
     response.title = "web2py sample listing"
@@ -125,7 +127,11 @@ def listing():
 
 = Sample Templating Engine =
 
-To handle simple templates like invoices, badges, certificates, etc., we can define two tables in web2py:
+PyFPDF and web2py can be used to make templates like invoices, badges, certificates, etc.:
+
+Sample: [http://pyfpdf.googlecode.com/files/invoice.pdf invoice.pdf]
+
+To handle multiples templates, we can define two tables in web2py:
 
  * pdf_template: document general information (name, paper size, etc.)
  * pdf_element: several rows for each document, describing graphics primitives and placeholders.
