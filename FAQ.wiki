@@ -40,7 +40,7 @@ the simplified import and usage:
 
 PyFPDF:
 {{{
-from gluon.contrib.pyfpdf import FPDF
+from pyfpdf import FPDF
 
 def get_me_a_pyfpdf():
     title = "This The Doc Title"
