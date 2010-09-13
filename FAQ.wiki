@@ -146,6 +146,6 @@ http://www.fpdf.org/dl.php?id=94
 # * Ported to Python 2.4 by Max (maxpat78@yahoo.it) on 2006-05
 }}}
 
-To avoid ambiguity, LGPL was chosen for this googlecode project (as Freeware isn't listed).
+To avoid ambiguity (and to be compatible with other free software, open source licenses), LGPL was chosen for this googlecode project (as Freeware isn't listed).
 Other FPDF ports had chosen similar licences (wxWindows Licence for C++ port, MIT licence for java port, etc.):
 http://www.fpdf.org/en/links.php
