@@ -113,7 +113,7 @@ For further information see:
 
 In contrast, WriteHTML support was recently released, so it must be considered in alpha state. 
 
-= What is the license pyfpdf? =
+= What is the licenseof this library (pyfpdf)? =
 
 Original FPDF uses a permissive license:
 http://www.fpdf.org/en/FAQ.php#q1
