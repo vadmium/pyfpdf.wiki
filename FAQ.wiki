@@ -7,7 +7,7 @@ Apologies in advance: Spanish is our main language, so there may be errors or in
 
 See [http://code.google.com/p/pyfpdf/ Project Home] for an overall introduction.
 
-= ¿What is FPDF? =
+= What is FPDF? =
 
 [http://www.fpdf.org FPDF] (and PyFPDF) is a library with low level primitives to easily generate PDF document. This is similar to ReportLab's graphics canvas, but with some methods to output "fluid" cells ("flowables" that can span multiple rows, pages, tables, columns, etc.), it has several methods ("hooks") that can be redefined, to fine-control headers, footers, etc.
 
@@ -15,7 +15,7 @@ Originally developed in PHP several years ago (as a free alternative to propieta
 
 For more information see: http://www.fpdf.org/en/links.php
 
-= ¿What this library *is not*? =
+= What this library *is not*? =
 
 This library is not a:
  * charts or widgets library (you can import PNG or JPG images, use PIL or any other library, or draw the figures yourself, see examples)
@@ -23,7 +23,7 @@ This library is not a:
  * XML /object definition language like [http://www.geraldoreports.org/ Geraldo Reports], Jasper Reports or similar (look at [WriteHTML] for simple HTML reports and [Templates] for fill-in-the-blank documents)
  * PDF text extractor/conversor, spltiter or similar. Look at [http://pybrary.net/pyPdf/ pyPdf]
 
-= ¿How does this library compares to ...? =
+= How does this library compares to ...? =
 
 Compared to other solutions, this library should be easier to use and adapt for
 most common documents (no need to use a page layout engine, style-sheets templates, or stories...), with a full control over the generated PDF document (including advanced features and extensions)
@@ -32,7 +32,7 @@ It is smaller (a single .py file <77K) and compilation or external libraries are
 
 It includes cell and multi_cell primitives to draw fluid document like invoices, listings/reports, and basic support for HTML rendering.
 
-= ¿How does the code looks like? =
+= How does the code looks like? =
 
 Following is a example similar to the reportlab one at the book of web2py, note
 the simplified import and usage:
@@ -91,7 +91,7 @@ def get_me_a_pdf():
     return data
 }}}
 
-= ¿Has this library any framework integration? =
+= Has this library any framework integration? =
 
 Yes, if you use web2py, you can make simple HTML reports that can be viewed in a browser, or donwloaded as PDF.
 
@@ -99,14 +99,14 @@ Also, using web2py DAL, you can easily set up a templating engine for PDF docume
 
 Look at Web2Py for examples
 
-= ¿What is the development status of this library? =
+= What is the development status of this library? =
 
 This library has more than 4 years since the initial port from PHP, but some code is in early development stages.
 Some other code is unported yet (mainly UTF-8 support and some advanced features), but PHP examples are available, so migration is trivial.
 
 Said that, a former version is working successfully and is commercially supported since late 2008 for AFIP (Argentina IRS) electronic invoices templates, in several environments (linux, windows, etc.). 
 
-It was originally included in [http://code.google.com/p/pyafipws/wiki/ProjectSummary PyRece], with over 1000 downloads to date.
+It was originally included in [http://code.google.com/p/pyafipws/wiki/ProjectSummary PyRece], with thousands downloads to date.
 
 For further information see:
  * http://www.pyafipws.com.ar/
@@ -114,3 +114,30 @@ For further information see:
  * http://groups.google.com/group/pyafipws 
 
 In contrast, WriteHTML support was recently released, so it must be considered in alpha state. 
+
+== What is the license pyfpdf?==
+
+Original FPDF uses a permissive license:
+http://www.fpdf.org/en/FAQ.php#q1
+
+  "FPDF is released under a permissive license: there is no usage
+  restriction. You may embed it freely in your application (commercial
+  or not), with or without modifications."
+
+fpdf.py is a revision of a port by Max Pat, in the original source uses the same licence:
+http://www.fpdf.org/dl.php?id=94
+
+{{{
+# * Software: FPDF
+# * Version:  1.53
+# * Date:     2004-12-31
+# * Author:   Olivier PLATHEY
+# * License:  Freeware
+# *
+# * You may use and modify this software as you wish.
+# * Ported to Python 2.4 by Max (maxpat78@yahoo.it) on 2006-05
+}}}
+
+To avoid ambiguity, LGPL was chosen for this googlecode project (as Freeware isn't listed).
+Other FPDF ports had chosen similar licences (wxWindows Licence for C++ port, MIT licence for java port, etc.):
+http://www.fpdf.org/en/links.php
