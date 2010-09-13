@@ -104,9 +104,7 @@ Look at Web2Py for examples
 This library has more than 4 years since the initial port from PHP, but some code is in early development stages.
 Some other code is unported yet (mainly UTF-8 support and some advanced features), but PHP examples are available, so migration is trivial.
 
-Said that, a former version is working successfully and is commercially supported since late 2008 for AFIP (Argentina IRS) electronic invoices templates, in several environments (linux, windows, etc.). 
-
-It was originally included in [http://code.google.com/p/pyafipws/wiki/ProjectSummary PyRece], with thousands downloads to date.
+Said that, a former version is working successfully and is commercially supported since late 2008 for electronic invoices templates compliant with AFIP (Argentina IRS) normative, in several environments (linux, windows, etc.). It was originally included in [http://code.google.com/p/pyafipws/wiki/ProjectSummary PyRece], with thousands downloads to date.
 
 For further information see:
  * http://www.pyafipws.com.ar/
