@@ -14,6 +14,8 @@ The following examples are packaged in a ready to run application:
 
 Currently, you need to download the latest versión [http://pyfpdf.googlecode.com/files/pyfpdf-1.54b.zip pyfpdf] and uncompress it in the `web2py, gluon, contrib` folder.
 
+*Note*: images are small so they may look like low quality ones. For better results, use bigger images: more DPI (screen is often 72/96DPI, printers are often 300/600DPI). As a rule of thumb, use half size when rendering to PDF, ie. if image is 500x200px, use 250x100px as width/height attributes of IMG tag.
+
 = Sample Report =
 
 You could make a "professional looking" bussiness report just using web2py HTML helpers, mixin headers, logos, charts, text and tables.
@@ -31,7 +33,7 @@ def report():
     response.title = "web2py sample report"
     
     # include a google chart (download it dynamically!)
-    url = "http://chart.apis.google.com/chart?cht=p3&chd=t:60,40&chs=250x100&chl=Hello|World&.png"
+    url = "http://chart.apis.google.com/chart?cht=p3&chd=t:60,40&chs=500x200&chl=Hello|World&.png"
     chart = IMG(_src=url, _width="250",_height="100")
 
     # create a small table with some data:
