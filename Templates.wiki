@@ -53,4 +53,4 @@ f.render("./template.pdf")
 
 }}}
 
-See template.py for a complete example.
+See template.py or Web2Py for a complete example.
