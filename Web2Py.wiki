@@ -14,7 +14,7 @@ The following examples are packaged in a ready to run application:
 
 Currently, you need to download the latest versión [http://pyfpdf.googlecode.com/files/pyfpdf-1.54b.zip pyfpdf] and uncompress it in the `web2py, gluon, contrib` folder.
 
-*Note*: images are small so they may look like low quality ones. For better results, use bigger images: more DPI (screen is often 72/96DPI, printers are often 300/600DPI). As a rule of thumb, use half size when rendering to PDF, ie. if image is 500x200px, use 250x100px as width/height attributes of IMG tag.
+*Note about images*: this sample images are small so they may look like low quality ones. For better results, use bigger images: more DPI (screen is often 72/96DPI, printers are often 300/600DPI). As a rule of thumb, use at least half of the image size when rendering to PDF, ie. if image is 500x200px, use 250x100px as width/height attributes of IMG tag.
 
 = Sample Report =
 
