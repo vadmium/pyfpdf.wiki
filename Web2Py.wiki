@@ -24,7 +24,7 @@ Te main advantage of this method is that the same report can be rendered in a HT
 
 Sample: [http://pyfpdf.googlecode.com/files/report.pdf report.pdf]
 
-Live Demo (HTML and PDF version):
+Updated Live Demo (HTML and PDF version):
  * https://www.web2py.com.ar/fpdf/default/report
  * https://www.web2py.com.ar/fpdf/default/report.pdf
 
@@ -83,7 +83,7 @@ Also, you can make nice tables that automatically spreads over several pages, wi
 
 Sample: [http://pyfpdf.googlecode.com/files/listing.pdf listing.pdf]
 
-Live Demo (HTML and PDF version):
+Updated Live Demo (HTML and PDF version):
  * https://www.web2py.com.ar/fpdf/default/listing
  * https://www.web2py.com.ar/fpdf/default/listing.pdf
 
@@ -148,7 +148,7 @@ PyFPDF and web2py can be used to make PDF documents using templates like invoice
 
 Sample: [http://pyfpdf.googlecode.com/files/invoice.pdf invoice.pdf]
 
-Live Demo: https://www.web2py.com.ar/fpdf/default/invoice.pdf
+Updated Live Demo: https://www.web2py.com.ar/fpdf/default/invoice.pdf
 
 To handle multiples templates, we can define two tables in web2py:
 
