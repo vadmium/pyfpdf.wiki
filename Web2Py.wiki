@@ -12,7 +12,9 @@ Also, using web2py DAL, you can easily set up a templating engine for PDF docume
 The following examples are packaged in a ready to run application:
 [http://pyfpdf.googlecode.com/files/web2py.app.fpdf.w2p web2py.app.fpdf.w2p]
 
-Currently, you need to download the latest versión [http://pyfpdf.googlecode.com/files/pyfpdf-1.54b.zip pyfpdf] and uncompress it in the `web2py, gluon, contrib` folder.
+PyFPDF is included in [http://www.web2py.com/ web2py] since release 1.85.2 
+
+Also, you can download the latest versión [http://pyfpdf.googlecode.com/files/pyfpdf-1.54b.zip pyfpdf] and uncompress it in the `web2py, gluon, contrib` folder.
 
 *Note about images*: this sample images are small so they may look like low quality ones. For better results, use bigger images: more DPI (screen is often 72/96DPI, printers are often 300/600DPI). As a rule of thumb, use at least half of the image size when rendering to PDF, ie. if image is 500x200px, use 250x100px as width/height attributes of IMG tag.
 
