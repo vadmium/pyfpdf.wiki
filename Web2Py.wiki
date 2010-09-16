@@ -1,4 +1,4 @@
-#summary web framework integration
+#summary web framework integration for PDF report and templates support
 #labels Featured,Phase-Support
 
 <wiki:toc max_depth="2" />
