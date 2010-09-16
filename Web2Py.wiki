@@ -12,7 +12,7 @@ Also, using web2py DAL, you can easily set up a templating engine for PDF docume
 The following examples are packaged in a ready to run application:
 [http://pyfpdf.googlecode.com/files/web2py.app.fpdf.w2p web2py.app.fpdf.w2p]
 
-PyFPDF is included in [http://www.web2py.com/ web2py] since release 1.85.2 
+PyFPDF is included in [http://www.web2py.com/ web2py] since release [http://www.web2py.com/examples/default/download 1.85.2] 
 
 Also, you can download the latest versión [http://pyfpdf.googlecode.com/files/pyfpdf-1.54b.zip pyfpdf] and uncompress it in the `web2py, gluon, contrib` folder.
 
