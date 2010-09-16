@@ -25,8 +25,8 @@ Te main advantage of this method is that the same report can be rendered in a HT
 Sample: [http://pyfpdf.googlecode.com/files/report.pdf report.pdf]
 
 Updated Live Demo (HTML and PDF version):
- * https://www.web2py.com.ar/fpdf/default/report
- * https://www.web2py.com.ar/fpdf/default/report.pdf
+ * http://www.web2py.com.ar/fpdf/default/report
+ * http://www.web2py.com.ar/fpdf/default/report.pdf
 
 {{{
 def report():
@@ -84,8 +84,8 @@ Also, you can make nice tables that automatically spreads over several pages, wi
 Sample: [http://pyfpdf.googlecode.com/files/listing.pdf listing.pdf]
 
 Updated Live Demo (HTML and PDF version):
- * https://www.web2py.com.ar/fpdf/default/listing
- * https://www.web2py.com.ar/fpdf/default/listing.pdf
+ * http://www.web2py.com.ar/fpdf/default/listing
+ * http://www.web2py.com.ar/fpdf/default/listing.pdf
 
 {{{
 def listing():
@@ -148,7 +148,7 @@ PyFPDF and web2py can be used to make PDF documents using templates like invoice
 
 Sample: [http://pyfpdf.googlecode.com/files/invoice.pdf invoice.pdf]
 
-Updated Live Demo: https://www.web2py.com.ar/fpdf/default/invoice.pdf
+Updated Live Demo: http://www.web2py.com.ar/fpdf/default/invoice.pdf
 
 To handle multiples templates, we can define two tables in web2py:
 
@@ -208,6 +208,7 @@ def invoice():
              title="Sample Invoice", author="Sample Company",
              subject="Sample Customer", keywords="Electronic TAX Invoice")
     
+    # create some random invoice line items and detail data
     detail = "Lorem ipsum dolor sit amet, consectetur. " * 5
     items = []
     for i in range(1, 30):
@@ -246,7 +247,7 @@ def invoice():
     pages = lines / (max_lines_per_page - 1)
     if lines % (max_lines_per_page - 1): pages = pages + 1
 
-    # completo campos y hojas
+    # fill placeholders for each page
     for page in range(1, pages+1):
         f.add_page()
         f['page'] = 'Page %s of %s' % (page, pages)
