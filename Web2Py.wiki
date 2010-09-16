@@ -239,6 +239,7 @@ def invoice():
         li_items[-1].update(amount = it['amount'],
                             price = it['price'])
 
+    # split detail into each line description
     obs="\n<U>Detail:</U>\n\n" + detail
     for ds in f.split_multicell(obs, 'item_description01'):
         li_items.append(dict(code=code, ds=ds, qty=qty, unit=unit, price=None, amount=None))
