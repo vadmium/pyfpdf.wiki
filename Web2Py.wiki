@@ -296,6 +296,7 @@ def invoice():
                 if it['amount'] is not None:
                     f['item_amount%02d' % li] = "%0.2f" % it['amount']
 
+        # last page? print totals:
         if pages == page:
             f['net'] = "%0.2f" % (total/Decimal("1.21"))
             f['vat'] = "%0.2f" % (total*(1-1/Decimal("1.21")))
