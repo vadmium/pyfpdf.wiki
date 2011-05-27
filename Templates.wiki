@@ -72,14 +72,12 @@ Over an element, double left click opens a dialog to edit its text and right cli
 You can select multiple items by holding down shift and left click them.
 To move the elements you can use the arrow keys or drag the elements.
 
-See below the types of elements and their definitions.
-
-As an example, the following screenshot shows the Visual Designer, with the sample invoice.csv file open and 'logo' element selected, editing its properties:
-
-http://pyfpdf.googlecode.com/files/designer.png
-
 To run it, just go to the directory and run:
 {{{
 python designer.py
 }}}
 (you need to have wx installed).
+
+As an example, the following screenshot shows the Visual Designer, with the sample invoice.csv file open and 'logo' element selected, editing its properties:
+
+http://pyfpdf.googlecode.com/files/designer.png
