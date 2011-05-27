@@ -8,7 +8,7 @@ Templates are predefined documents (like invoices, tax forms, etc.), where each 
 This elements can act as placeholders, so the program can change the default text "filling" the document.
 
 Also, the elements can be defined in a CSV file or in a database, so the user can easily adapt the form to his printing needs.
-
+ 
 Template is used like a dict, setting it items values.
 
 = Details =
@@ -54,3 +54,32 @@ f.render("./template.pdf")
 }}}
 
 See template.py or Web2Py for a complete example.
+
+= Designer =
+
+This library includes a program `designer.py` to visually modify the designs of a template (i.e., an invoice, report, etc.)
+
+Input files are CSV spreadsheets describing the design (see above).
+Once opened, the designer displays the template with the elements as how they will be located.
+
+The toolbar has buttons for:
+  * Open, save and print (preview) template
+  * Add, delete and duplicate
+  * Find items by name or by text
+  * Find and replace (modify selected elements, mainly move x/y)
+
+Over an element, double left click opens a dialog to edit its text and right click opens a dialog with the properties window.
+You can select multiple items by holding down shift and left click them.
+To move the elements you can use the arrow keys or drag the elements.
+
+See below the types of elements and their definitions.
+
+As an example, the following screenshot shows the Visual Designer, with the sample invoice.csv file open and 'logo' element selected, editing its properties:
+
+http://pyfpdf.googlecode.com/files/designer.png
+
+To run it, just go to the directory and run:
+{{{
+python designer.py
+}}}
+(you need to have wx installed).
