@@ -30,6 +30,8 @@ HTML tags and attributes supported:
     * TH: highlight cells (align, bgcolor, width attributes)
     * TD: rows (align, bgcolor, width attribute)
 
+Note: Tables should have at least a first TH row with width attribute.
+
 = Example =
 
 {{{
