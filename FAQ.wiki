@@ -101,8 +101,7 @@ Look at Web2Py for examples
 
 = What is the development status of this library? =
 
-This library has more than 4 years since the initial port from PHP, but some code is in early development stages.
-Some other code is unported yet (mainly UTF-8 support and some advanced features), but PHP examples are available, so migration is trivial.
+This library has more than 4 years since the initial port from PHP. Some code is in early development stages (mainly UTF-8 support and some advanced features). The good news are than PHP versions and examples are available since long time ago, so migration and some bug-fixes are easy.
 
 Said that, a former version is working successfully and is commercially supported since late 2008 for electronic invoices templates compliant with AFIP (Argentina IRS) normative, in several environments (linux, windows, etc.). It was originally included in [http://code.google.com/p/pyafipws/wiki/ProjectSummary PyRece], with thousands downloads to date.
 
@@ -111,7 +110,7 @@ For further information see:
  * http://code.google.com/p/pyafipws/
  * http://groups.google.com/group/pyafipws 
 
-In contrast, WriteHTML support was recently released, so it must be considered in alpha state. 
+In contrast, WriteHTML support is not complete, so it must be considered in alpha state. Further enhancements using web2py helpers and xml parser will enable to parse more complex HTML files.
 
 = What is the license of this library (pyfpdf)? =
 
