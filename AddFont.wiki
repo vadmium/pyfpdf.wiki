@@ -30,7 +30,7 @@ family:
  Family font. Used as a reference for SetFont, for example: `'dejavu'`
 
 style:
- Font style. Deprecated, maintained for backward compatibility.
+ Font style. Deprecated, maintained only for backward compatibility.
 
 fname:
  Font file name (i.e. `'DejaVuSansCondensed.ttf'`). You can specify a full path, if not, the file will be searched in `FPDF_FONTPATH` or `SYSTEM_TTFONTS`
