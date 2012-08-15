@@ -17,7 +17,7 @@ Imports a !TrueType, !OpenType or Type1 font and makes it available.
  * `FPDF_FONTPATH` (by default, `font` folder in the fpdf package directory)
  * `SYSTEM_TTFONTS` (i.e. `C:\WINDOWS\FONTS`) 
 
-If the file corresponding to the requested font is not found, the error "TTF Font file not found: " is issued.
+If the file corresponding to the requested font is not found, the runtime exception _"TTF Font file not found: "_ is raised.
 
 For more information, see [Unicode] suport page.
 
