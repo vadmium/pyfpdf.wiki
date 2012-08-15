@@ -93,6 +93,16 @@ pdf.output("unicode.pdf", 'F')
 
 View the result here: [https://pyfpdf.googlecode.com/hg/tutorial/unicode.pdf unicode.pdf]
 
+== Metric Files ==
+
+FPDF will try to automatically generate metrics about TTF font files to speed up their processing.
+
+Such metrics are stored using the Python Pickle format (`.pkl` extension), by default in the font directory (ensure Read/Write permission)
+
+TTF metric files often weight about 650K, so keep that in mind if you use many TTF fonts and have disk size or memory limitations. 
+
+By default, metric files are not imported as it could cause a temporary memory leak if not managed properly.
+
 == Free Font Pack and Copyright Restrictions ==
 
 For your convenience, some installers include the optional [http://pyfpdf.googlecode.com/files/fpdf_unicode_font_pack.zip "Free Unicode TrueType Font Pack"] (96 TTF files, 16MB compressed) with common fonts commonly distributed with GNU/Linux operating systems (see above for a complete description)
