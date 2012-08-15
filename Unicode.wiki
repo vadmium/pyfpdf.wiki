@@ -103,7 +103,7 @@ TTF metric files often weight about 650K, so keep that in mind if you use many T
 
 By default, metric files are not imported as it could cause a temporary memory leak if not managed properly.
 
-In most circumstances, you will not note any difference in storing metric files vs. generating them in each run (according basic tests, YMMV)
+In most circumstances, you will not note any difference about storing metric files vs. generating them in each run (according basic tests, YMMV)
 
 == Free Font Pack and Copyright Restrictions ==
 
