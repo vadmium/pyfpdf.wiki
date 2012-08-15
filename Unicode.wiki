@@ -95,15 +95,15 @@ View the result here: [https://pyfpdf.googlecode.com/hg/tutorial/unicode.pdf uni
 
 == Metric Files ==
 
-FPDF will try to automatically generate metrics about TTF font files to speed up their processing.
+FPDF will try to automatically generate metrics (i.e. character widths) about TTF font files to speed up their processing.
 
 Such metrics are stored using the Python Pickle format (`.pkl` extension), by default in the font directory (ensure Read/Write permission!)
 
 TTF metric files often weight about 650K, so keep that in mind if you use many TTF fonts and have disk size or memory limitations. 
 
-By default, metric files are not imported as it could cause a temporary memory leak if not managed properly.
+By default, metric files are not imported as they could cause a temporary memory leak if not managed properly (this could be an issue in  a webserver enviroment whit many processes/threads, so the default implementation discards metrics when FPDF objects are disposed).
 
-In most circumstances, you will not note any difference about storing metric files vs. generating them in each run (according basic tests, YMMV)
+In most circumstances, you will not note any difference about storing metric files vs. generating them in each run (according basic tests, elapsed time is equivalent, YMMV)
 
 == Free Font Pack and Copyright Restrictions ==
 
