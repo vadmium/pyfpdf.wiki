@@ -105,7 +105,7 @@ By design, metric files are not imported as they could cause a temporary memory 
 
 In most circumstances, you will not notice any difference about storing metric files vs. generating them in each run (according basic tests, elapsed time is equivalent, YMMV)
 
-Like the orginal php implementation, this library should work even if it could not store the metric file, and as no source code file is generated at runtime, it should work in restricted environments.
+Like the original php implementation, this library should work even if it could not store the metric file, and as no source code file is generated at runtime, it should work in restricted environments.
 
 == Free Font Pack and Copyright Restrictions ==
 
