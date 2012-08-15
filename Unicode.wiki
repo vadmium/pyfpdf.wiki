@@ -1,0 +1,102 @@
+#summary unicode font support (based on script91.php)
+#labels Phase-Support,Featured
+
+= Introduction =
+
+The FPDF class was modified adding UTF-8 support.
+Moreover, it embeds only the necessary parts of the fonts that are used in the document, making the file size much smaller than if the whole fonts were embedded. These features were originally developed for the mPDF project, and ported from [http://www.fpdf.org/en/script/script91.php sFPDF] LPGP PHP version by [mailto:ian@bpm1.com?subject=sFPDF Ian Back].
+
+Before you can use UTF-8, you have to install at least one Unicode font in the font directory (or system font folder). Some free font packages are available for download (extract them into font folder):
+
+Fonts from the DejaVu family:
+
+ * DejaVu Sans
+ * DejaVu Sans Condensed
+ * DejaVu Serif
+ * DejaVu Serif Condensed
+ * DejaVu Sans Mono
+
+Fonts from the GNU FreeFont family:
+
+ * FreeSans
+ * FreeSerif
+ * FreeMono
+
+
+Then, to use a Unicode font in your script, pass true as the fourth parameter of AddFont().
+
+== Example ==
+
+This example uses the DejaVu Sans Condensed font to display some Unicode strings. Be sure to install the font in the ´font´ directory first.
+
+{{{
+#!/usr/bin/env python
+# -*- coding: utf8 -*-
+
+from fpdf import FPDF
+
+pdf = FPDF()
+pdf.add_page()
+
+# Add a DejaVu Unicode font (uses UTF-8)
+# Supports more than 200 languages. For a coverage status see:
+# http://dejavu.svn.sourceforge.net/viewvc/dejavu/trunk/dejavu-fonts/langcover.txt
+pdf.add_font('DejaVu','','DejaVuSansCondensed.ttf',uni=True)
+pdf.set_font('DejaVu','',14)
+
+text = u"""
+English: Hello World
+Greek: Γειά σου κόσμος
+Polish: Witaj świecie
+Portuguese: Olá mundo
+Russian: Здравствулте мир
+Vietnamese: Xin chào thế giới
+Arabic: مرحبا العالم
+Hebrew: שלום עולם
+"""
+
+for txt in text.split('\n'):
+    pdf.write(8, txt)
+    pdf.ln(8)
+
+# Add a Indic Unicode font (uses UTF-8)
+# Supports: Bengali, Devanagari, Gujarati, 
+#           Gurmukhi (including the variants for Punjabi) 
+#           Kannada, Malayalam, Oriya, Tamil, Telugu, Tibetan
+pdf.add_font('gargi', '', 'gargi.ttf', uni=True) 
+pdf.set_font('gargi', '', 14)
+pdf.write(8, u'Hindi: à¤¨à¤®à¤¸à¥à¤¤à¥‡ à¤¦à¥à¤¨à¤¿à¤¯à¤¾')
+pdf.ln(20)
+
+# Add a AR PL New Sung Unicode font (uses UTF-8)
+# The Open Source Chinese Font (also supports others east-asia languages)
+pdf.add_font('fireflysung','','fireflysung.ttf',uni=True)
+pdf.set_font('fireflysung','',14)
+pdf.write(8, u'Chinese: ä½ å¥½ä¸–ç•Œ\n')
+pdf.write(8, u'Japanese: ã“ã‚“ã«ã¡ã¯ä¸–ç•Œ\n')
+pdf.ln(10)
+
+# Add a Alee Unicode font (uses UTF-8)
+# General purpose Hangul truetype fonts that Contain Korean syllable 
+# and Latin9 (iso8859-15) characters.
+pdf.add_font('eunjin','','Eunjin.ttf',uni=True)
+pdf.set_font('eunjin','',14)
+pdf.write(8, u'Korean: ì•ˆë…•í•˜ì„¸ìš”')
+pdf.ln(20)
+
+# Add a Fonts-TLWG (formerly ThaiFonts-Scalable) (uses UTF-8)
+pdf.add_font('waree','','Waree.ttf',uni=True)
+pdf.set_font('waree','',14)
+pdf.write(8, u'Thai: à¸ªà¸§à¸±à¸ªà¸”à¸µà¸Šà¸²à¸§à¹‚à¸¥à¸')
+pdf.ln(20)
+
+# Select a standard font (uses windows-1252)
+pdf.set_font('Arial','',14)
+pdf.ln(10)
+pdf.write(5, 'This is standard built-in font')
+
+pdf.output("unicode.pdf",'F')
+}}}
+
+
+View the result here.
