@@ -1,4 +1,4 @@
-#summary unicode font support (based on sFPDF)
+#summary unicode utf-8 ttf font support (based on sFPDF)
 #labels Phase-Support,Featured
 
 = Introduction =
