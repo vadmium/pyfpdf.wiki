@@ -13,7 +13,7 @@ Before you can use UTF-8, you have to install at least one Unicode font in the f
  * [http://en.wikipedia.org/wiki/Help:Multilingual_support_(Indic) Indic] (ttf-indic-fonts debian/ubuntu package) for Bengali, Devanagari, Gujarati, Gurmukhi (including the variants for Punjabi),  Kannada, Malayalam, Oriya, Tamil, Telugu, Tibetan
  * [http://www.study-area.org/apt/firefly-font/ AR PL New Sung] (firefly): The Open Source Chinese Font (also supports others east-asia languages)
  * [https://wiki.archlinux.org/index.php/Fonts Alee] (ttf-alee arch linux package):  General purpose Hangul truetype fonts that Contain Korean syllable and Latin9 (iso8859-15) characters.
- * [http://linux.thai.net/projects/fonts-tlwg/ Fonts-TLWG] (formerly ThaiFonts-Scalable) 
+ * [http://linux.thai.net/projects/fonts-tlwg/ Fonts-TLWG] (formerly !ThaiFonts-Scalable) 
 
 Then, to use a Unicode font in your script, pass `True` as the fourth parameter of AddFont().
 
