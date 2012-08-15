@@ -1,4 +1,4 @@
-#summary unicode font support (based on script91.php)
+#summary unicode font support (based on sFPDF)
 #labels Phase-Support,Featured
 
 = Introduction =
