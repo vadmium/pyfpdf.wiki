@@ -15,11 +15,11 @@ Before you can use UTF-8, you have to install at least one Unicode font in the f
  * [https://wiki.archlinux.org/index.php/Fonts Alee] (ttf-alee arch linux package):  General purpose Hangul truetype fonts that Contain Korean syllable and Latin9 (iso8859-15) characters.
  * [http://linux.thai.net/projects/fonts-tlwg/ Fonts-TLWG] (formerly ThaiFonts-Scalable) 
 
-Then, to use a Unicode font in your script, pass true as the fourth parameter of AddFont().
+Then, to use a Unicode font in your script, pass `True` as the fourth parameter of AddFont().
 
 == Example ==
 
-This example uses the DejaVu Sans Condensed font to display some Unicode strings. Be sure to install the font in the ´font´ directory first.
+This example uses several free fonts to display some Unicode strings. Be sure to install the fonts in the ´font´ directory first.
 
 {{{
 #!/usr/bin/env python
