@@ -29,6 +29,8 @@ c:\Python32\python.exe setup.py install
 c:\Python32\python.exe tests\py3k.py
 }}}
 
+`setup.py` has the logic to detect the interpreter version and install the correct version of the library.
+
 = Status =
 
 Currently (version 1.7, August 2012) there is early experimental support for Python 3:
