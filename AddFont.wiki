@@ -9,9 +9,9 @@ fpdf.add_font(family, style='', fname='', uni=False)
 
 === Description ===
 
-Imports a TrueType, OpenType or Type1 font and makes it available. 
+Imports a !TrueType, !OpenType or !Type1 font and makes it available. 
 
-*Warning:* For OpenType or Type1 it is necessary to generate a font definition file first with the MakeFont utility. This feature is currently deprecated in favour to TrueType unicode font support (whose are automatically processed with the `ttfonts.py` included utility).
+*Warning:* For !Type1 and legacy fonts it is necessary to generate a font definition file first with the `MakeFont` utility. This feature is currently deprecated in favour to TrueType unicode font support (whose are automatically processed with the `ttfonts.py` included utility).
 
 *Note*: the font source files must be accessible. They are searched successively in (if this constants are defined):
  * `FPDF_FONTPATH` (by default, `font` folder in the fpdf package directory)
@@ -40,7 +40,7 @@ uni:
 
 You must _not call_ AddFont for PDF Standard Latin-1 fonts (Courier, Helvetica, Times, Symbol, Zapfdingbats), use SetFont directly in that case.
 
-Calling this method with uni=False is discouraged as Type1 support is complex and deprecated.
+Calling this method with uni=False is discouraged as legacy font support is complex and deprecated.
  
 
 === Example ===
