@@ -8,7 +8,7 @@ Moreover, it embeds only the necessary parts of the fonts that are used in the d
 
 Before you can use UTF-8, you have to install at least one Unicode font in the font directory (or system font folder). Some free font packages are available for download (extract them into font folder):
 
- * [http://dejavu-fonts.org/ DejaVu] family: Sans, Sans Condensed, Serif, Serif Condensed, Sans Mono
+ * [http://dejavu-fonts.org/ DejaVu] family: Sans, Sans Condensed, Serif, Serif Condensed, Sans Mono (Supports more than 200 languages)
  * [http://www.gnu.org/software/freefont/ GNU FreeFont] family: !FreeSans, !FreeSerif, !FreeMono
  * [http://en.wikipedia.org/wiki/Help:Multilingual_support_(Indic) Indic] (ttf-indic-fonts debian/ubuntu package) for Bengali, Devanagari, Gujarati, Gurmukhi (including the variants for Punjabi),  Kannada, Malayalam, Oriya, Tamil, Telugu, Tibetan
  * [http://www.study-area.org/apt/firefly-font/ AR PL New Sung (firefly) Unicode font] (uses UTF-8): The Open Source Chinese Font (also supports others east-asia languages)
