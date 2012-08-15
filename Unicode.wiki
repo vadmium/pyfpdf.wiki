@@ -4,7 +4,7 @@
 = Introduction =
 
 The FPDF class was modified adding UTF-8 support.
-Moreover, it embeds only the necessary parts of the fonts that are used in the document, making the file size much smaller than if the whole fonts were embedded. These features were originally developed for the mPDF project, and ported from [http://www.fpdf.org/en/script/script91.php sFPDF] LPGP PHP version by [mailto:ian@bpm1.com?subject=sFPDF Ian Back].
+Moreover, it embeds only the necessary parts of the fonts that are used in the document, making the file size much smaller than if the whole fonts were embedded. These features were originally developed for the [http://mpdf.bpm1.com/ mPDF] project, and ported from [http://www.fpdf.org/en/script/script91.php sFPDF] LPGP PHP version by [mailto:ian@bpm1.com?subject=sFPDF Ian Back].
 
 Before you can use UTF-8, you have to install at least one Unicode font in the font directory (or system font folder). Some free font packages are available for download (extract them into font folder):
 
