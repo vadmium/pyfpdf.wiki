@@ -15,6 +15,8 @@ Before you can use UTF-8, you have to install at least one Unicode font in the f
  * [https://wiki.archlinux.org/index.php/Fonts Alee] (ttf-alee arch linux package):  General purpose Hangul truetype fonts that Contain Korean syllable and Latin9 (iso8859-15) characters.
  * [http://linux.thai.net/projects/fonts-tlwg/ Fonts-TLWG] (formerly !ThaiFonts-Scalable) 
 
+These fonts are included with this library installers, see [Unicode#Free_Font_Pack_and_Copyright_Restrictions Free Font Pack for FPDF] below for more information.
+
 Then, to use a Unicode font in your script, pass `True` as the fourth parameter of AddFont().
 
 == Example ==
