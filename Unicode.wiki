@@ -92,3 +92,10 @@ pdf.output("unicode.pdf", 'F')
 
 
 View the result here: [https://pyfpdf.googlecode.com/hg/tutorial/unicode.pdf unicode.pdf]
+
+== Free Font Pack and Copyright Restrictions ==
+
+For your convenience, some installers include the optional [http://pyfpdf.googlecode.com/files/fpdf_unicode_font_pack.zip "Free Unicode TrueType Font Pack"] (96 TTF files, 16MB compressed) with common fonts commonly distributed with GNU/Linux operating systems (see above for a complete description)
+
+You can use any TTF font file as long embedding usage is allowed in the licence.
+If not, a runtime exception will be raised saying: "ERROR - Font file filename.ttf cannot be embedded due to copyright restrictions."
