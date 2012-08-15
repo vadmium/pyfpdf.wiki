@@ -103,7 +103,7 @@ TTF metric files often weight about 650K, so keep that in mind if you use many T
 
 By design, metric files are not imported as they could cause a temporary memory leak if not managed properly (this could be an issue in  a webserver environment with many processes/threads, so the current implementation discards metrics when FPDF objects are disposed).
 
-In most circumstances, you will not notice any difference about storing metric files vs. generating them in each run (according basic tests, elapsed time is equivalent, YMMV)
+In most circumstances, you will not notice any difference about storing metric files vs. generating them in each run on-the-fly (according basic tests, elapsed time is equivalent, YMMV)
 
 Like the original php implementation, this library should work even if it could not store the metric file, and as no source code file is generated at runtime, it should work in restricted environments.
 
