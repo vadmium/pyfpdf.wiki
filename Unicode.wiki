@@ -101,9 +101,9 @@ Such metrics are stored using the Python Pickle format (`.pkl` extension), by de
 
 TTF metric files often weight about 650K, so keep that in mind if you use many TTF fonts and have disk size or memory limitations. 
 
-By default, metric files are not imported as they could cause a temporary memory leak if not managed properly (this could be an issue in  a webserver enviroment whit many processes/threads, so the default implementation discards metrics when FPDF objects are disposed).
+By design, metric files are not imported as they could cause a temporary memory leak if not managed properly (this could be an issue in  a webserver environment whit many processes/threads, so the current implementation discards metrics when FPDF objects are disposed).
 
-In most circumstances, you will not note any difference about storing metric files vs. generating them in each run (according basic tests, elapsed time is equivalent, YMMV)
+In most circumstances, you will not notice any difference about storing metric files vs. generating them in each run (according basic tests, elapsed time is equivalent, YMMV)
 
 == Free Font Pack and Copyright Restrictions ==
 
