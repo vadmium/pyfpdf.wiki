@@ -18,6 +18,17 @@ Most string/buffering methods are encapsulated in well-known places (like `_out 
 
 Also, the library is unicode aware since version 1.7, so also that impact could be mitigated.
 
+= Conversion Script =
+
+In windows, you can use `py3k.bat`, that just calls `2to3.py`, install de package and runt the basic test:
+
+{{{
+mkdir fpdf_py3k
+c:\python32\tools\Scripts\2to3.py -f all -w -o fpdf_py3k -n fpdf 
+c:\Python32\python.exe setup.py install
+c:\Python32\python.exe tests\py3k.py
+}}}
+
 = Status =
 
 Currently (version 1.7, August 2012) there is early experimental support for Python 3:
