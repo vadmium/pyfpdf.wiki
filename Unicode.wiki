@@ -19,7 +19,7 @@ Then, to use a Unicode font in your script, pass `True` as the fourth parameter 
 
 == Example ==
 
-This example uses several free fonts to display some Unicode strings. Be sure to install the fonts in the ´font´ directory first.
+This example uses several free fonts to display some Unicode strings. Be sure to install the fonts in the `font` directory first.
 
 {{{
 #!/usr/bin/env python
