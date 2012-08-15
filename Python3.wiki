@@ -58,7 +58,7 @@ pdf.write(5, 'hello world %s áéíóúüñ' % sys.version)
 pdf.output('py3k.pdf','F')
 }}}
 
-View the result here: [https://pyfpdf.googlecode.com/hg/tests/py3k.pdf unicode.pdf]
+View the result here: [https://pyfpdf.googlecode.com/hg/tests/py3k.pdf py3k.pdf]
 
 It should contain:
 
