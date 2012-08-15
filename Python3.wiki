@@ -23,5 +23,24 @@ Also, the library is unicode aware since version 1.7, so also that impact could 
 Currently (version 1.7, August 2012) there is early experimental support for Python 3:
  * basic directives are supported (at least `add_page`, `set_font`, `ln`, `write`, `output`)
  * compression is not yet supported (zlib support should be rewritten)
- * unicode is not yet supported, use windows-1252 standards font
+ * ttf unicode fonts are not yet supported, use windows-1252 standards fonts
  * image support is untested (its depends also on PIL)
+
+= Example =
+
+The following example runs unmodified on Python 2.x and Python 3.x
+
+{{{
+from fpdf import FPDF
+    
+pdf = FPDF()
+# compression is not yet supported in py3k version
+pdf.compress = False
+pdf.add_page()
+# unicode is not yet supported in py3k version, use windows-1252 standards font
+pdf.set_font('Arial', '', 14)  
+pdf.ln(10)
+pdf.write(5, 'hello world %s áéíóúüñ' % sys.version)
+
+pdf.output('py3k.pdf','F')
+}}}
