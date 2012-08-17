@@ -4,7 +4,7 @@
 == Image ==
 
 {{{
-fpdf.mage(name,x,y,w=0,h=0,type='',link='')
+fpdf.mage(name, x=None, y=None, w=0, h=0, type='', link='')
 }}}
 
 === Description ===
@@ -26,7 +26,7 @@ For PNGs, are allowed:
  * true colors (24 bits)
 but are not supported:
  * Interlacing
- * Alpha channel
+ * ~~Alpha channel~~ (_prior version 1.7_)
 For GIFs: in case of an animated GIF, only the first frame is used.
 
 If a transparent color is defined, it is taken into account.
@@ -42,9 +42,9 @@ It is possible to put a link on the image.
 file:
  Path or URL of the image.
 x:
- Abscissa of the upper-left corner. If not specified or equal to null, the current abscissa is used.
+ Abscissa of the upper-left corner. If not specified or equal to null, the current abscissa is used (_version 1.7.1 and up_).
 y:
- Ordinate of the upper-left corner. If not specified or equal to null, the current ordinate is used; moreover, a page break is triggered first if necessary (in case automatic page breaking is enabled) and, after the call, the current ordinate is moved to the bottom of the image.
+ Ordinate of the upper-left corner. If not specified or equal to null, the current ordinate is used; moreover, a page break is triggered first if necessary (in case automatic page breaking is enabled) and, after the call, the current ordinate is moved to the bottom of the image (_version 1.7.1 and up_).
 w:
  Width of the image in the page. If not specified or equal to zero, it is automatically calculated.
 h:
