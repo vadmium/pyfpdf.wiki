@@ -11,7 +11,11 @@ Also, the elements can be defined in a CSV file or in a database, so the user ca
  
 Template is used like a dict, setting it items values.
 
-= Details =
+= Details - Template definition =
+
+A template is composed of a Header and a list of elements.
+
+The header contains the page format, title of the document and other metadata.
 
 Elements have the following properties (columns in a CSV, fields in a database):
 
@@ -26,14 +30,25 @@ Elements have the following properties (columns in a CSV, fields in a database):
  * text: default string, can be replaced at runtime
  * priority: Z-Order 
 
-Elements can be defined manually (just passing a dict), or they can be read from a CSV sheet (using parse_csv)
 
-= Example =
+
+= How to create a template =
+
+A template can be created in 3 ways:
+ * By defining everything manually in a hardcoded way
+ * By using a template definition in a CSV document and parsing the CSV with Template.parse_dict() 
+ * By defining the template in a database (this applies to Web2Py integration)
+
+
+Note the following, the definition of a template will contain the elements. The header will be given during instantiation (except for the database method).
+
+= Example - Hardcoded =
 
 {{{
 
 from pyfpdf import Template
 
+#this will define the ELEMENTS that will compose the template. 
 elements = [
     { 'name': 'company_logo', 'type': 'I', 'x1': 20.0, 'y1': 17.0, 'x2': 78.0, 'y2': 30.0, 'font': None, 'size': 0.0, 'bold': 0, 'italic': 0, 'underline': 0, 'foreground': 0, 'background': 0, 'align': 'I', 'text': 'logo', 'priority': 2, },
     { 'name': 'company_name', 'type': 'T', 'x1': 17.0, 'y1': 32.5, 'x2': 115.0, 'y2': 37.5, 'font': 'Arial', 'size': 12.0, 'bold': 1, 'italic': 0, 'underline': 0, 'foreground': 0, 'background': 0, 'align': 'I', 'text': '', 'priority': 2, },
@@ -43,19 +58,24 @@ elements = [
     { 'name': 'barcode', 'type': 'BC', 'x1': 20.0, 'y1': 246.5, 'x2': 140.0, 'y2': 254.0, 'font': 'Interleaved 2of5 NT', 'size': 0.75, 'bold': 0, 'italic': 0, 'underline': 0, 'foreground': 0, 'background': 0, 'align': 'I', 'text': '200000000001000159053338016581200810081', 'priority': 3, },
 ]
 
+#here we instantiate the template and define the HEADER
 f = Template(format="A4",elements=elements,
              title="Sample Invoice")
 f.add_page()
+
+#we FILL some of the fields of the template with the information we want
+#note we access the elements treating the template instance as a "dict"
 f["company_name"] = "Sample Company"
 f["company_logo"] = "pyfpdf/tutorial/logo.png"
 
+#and now we render the page
 f.render("./template.pdf")
 
 }}}
 
 See template.py or Web2Py for a complete example.
 
-= Designer =
+= Designer - GUI tool to design templates =
 
 This library includes a program `designer.py` to visually modify the designs of a template (i.e., an invoice, report, etc.)
 
@@ -77,6 +97,25 @@ To run it, just go to the directory and run:
 python designer.py
 }}}
 (you need to have wx installed).
+
+if you are having problems making it work, so change the imports on designer.py file for the following (it should be fixed in the next version):
+
+{{{
+import os, sys
+import wx
+import wx.lib
+import wx.lib.ogl as ogl
+try:
+    from wx.lib.wordwrap import wordwrap
+except ImportError:
+    wordwrap = lambda text, width, dc: text
+
+try:
+    from template import Template
+except ImportError:
+    # we are frozen?
+    from fpdf.template import Template
+}}}
 
 As an example, the following screenshot shows the Visual Designer, with the sample invoice.csv file open and 'logo' element selected, editing its properties:
 
