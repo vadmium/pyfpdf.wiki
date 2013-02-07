@@ -75,6 +75,33 @@ f.render("./template.pdf")
 
 See template.py or Web2Py for a complete example.
 
+= Example - Elements defined in CSV  file = 
+You define your elements in a csv file "mycsvfile.csv"
+that will look like:
+{{{
+line0;T;20.0;13.0;190.0;13.0;times;10.0;0;0;0;0;65535;C;;0
+line1;T;20.0;67.0;190.0;67.0;times;10.0;0;0;0;0;65535;C;;0
+name0;T;21;14;104;25;times;16.0;0;0;0;0;0;C;;2
+title0;T;64;26;104;30;times;10.0;0;0;0;0;0;C;;2
+}}}
+
+Remember that each line represents an Element and each field represents one of the properties of the element in the following order:
+('name','type','x1','y1','x2','y2','font','size','bold','italic','underline','foreground','background','align','text','priority', 'multiline')
+
+Then you can use the file like this:
+
+{{{
+def test_template():
+    f = Template(format="A4",
+                 title="Sample Invoice")
+    f.parse_csv("mycsvfile.csv")
+    f.add_page()
+    f["company_name"] = "Sample Company"
+    response.headers['Content-Type']='application/pdf'
+    return f.render("./template.pdf",dest='S')
+
+}}}
+
 = Designer - GUI tool to design templates =
 
 This library includes a program `designer.py` to visually modify the designs of a template (i.e., an invoice, report, etc.)
