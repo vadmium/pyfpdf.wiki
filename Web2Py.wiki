@@ -18,6 +18,7 @@ Also, you can download the latest versión [http://pyfpdf.googlecode.com/files/p
 
 *Note about images*: this sample images are small so they may look like low quality ones. For better results, use bigger images: more DPI (screen is often 72/96DPI, printers are often 300/600DPI). As a rule of thumb, use at least half of the image size when rendering to PDF, ie. if image is 500x200px, use 250x100px as width/height attributes of IMG tag.
 
+
 = Sample Report =
 
 You could make a "professional looking" bussiness report just using web2py HTML helpers, mixin headers, logos, charts, text and tables.
@@ -144,6 +145,13 @@ def listing():
         return dict(table=table)}}}
 }}}
 
+
+= Samples Template Definitions = 
+
+As stated in the [Templates] page, there are 3 ways of putting your templates in place. As in that page there are samples for the manually hardcoded way and the CSV document loading, here we will only show a sample of the template engine.
+
+
+
 = Sample Templating Engine =
 
 PyFPDF and web2py can be used to make PDF documents using templates like invoices, badges, certificates, etc.:
@@ -186,9 +194,34 @@ db.define_table("pdf_element",
     )
 }}}
 
+Warning: the fields "type", "size" and "text" are reserved for some DB engines. proposals for new naming ideas are welcomed. 
+
 At this point you could go to web2py AppAdmin and start to define your document templates, or use import/export functions to reuse your already defined formats!
 
-Then, you can use PyFPDF [Templates] directly reading rows elements from the web2py database:
+Note: if you used designer.py to create the templates, and you want to import the templates with the Web2Py database admin you will have to modify the file.
+
+So; designer.py outputs a file like this: 
+{{{
+line0;T;20.0;13.0;190.0;13.0;times;10.0;0;0;0;0;65535;C;;0
+line1;T;20.0;67.0;190.0;67.0;times;10.0;0;0;0;0;65535;C;;0
+name0;T;21;14;104;25;times;16.0;0;0;0;0;0;C;;2
+title0;T;64;26;104;30;times;10.0;0;0;0;0;0;C;;2
+}}}
+
+You will have to make it look lke this:
+
+{{{
+pdf_element.pdf_template_id, pdf_element.name, pdf_element.type, pdf_element.x1, pdf_element.y1, pdf_element.x2, pdf_element.y2, pdf_element.font, pdf_element.size, pdf_element.bold, pdf_element.italic, pdf_element.underline, pdf_element.foreground, pdf_element.background, pdf_element.align, pdf_element.text, pdf_element.priority
+1,line0,T,20.0,283.0,190.0,283.0,times,10.0,0,0,0,0,65535,C,,0
+1,line1,T,20.0,337.0,190.0,337.0,times,10.0,0,0,0,0,65535,C,,0
+1,name0,T,21,14,104,25,times,16.0,0,0,0,0,0,C,,2
+1,title0,T,64,26,104,30,times,10.0,0,0,0,0,0,C,,2
+}}}
+Where the first number indicates the template ID (important for the database system), and the first line indicates the database fields to fill.
+
+A simple python script should do the trick.
+
+After defining and filling your database, you can use PyFPDF [Templates] directly reading rows elements from the web2py database:
 
 For example, for an invoice, in a controller you could write:
 {{{
