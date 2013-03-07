@@ -183,3 +183,21 @@ The GetStringWidth method allows to determine the length of a string in the curr
 The method used to print the paragraphs is MultiCell. Each time a line reaches the right extremity of the cell or a carriage return character is met, a line break is issued and a new cell automatically created under the current one. Text is justified by default. 
 
 Two document properties are defined: the title (SetTitle) and the author (SetAuthor). Properties can be viewed by two means. First is to open the document directly with Acrobat Reader, go to the File menu and choose the Document Properties option. The second, also available from the plug-in, is to right-click and select Document Properties.
+
+== Installation Notes ==
+
+Previously, to import the object you should use the pyfpdf package:
+
+{{{
+from pyfpdf import FPDF
+}}}
+
+After version 1.7, to import it you should use the fpdf package:
+
+{{{
+from fpdf import FPDF
+}}}
+
+
+
+
