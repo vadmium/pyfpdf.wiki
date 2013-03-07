@@ -6,7 +6,7 @@
 Let's start with the classic example: 
 
 {{{
-from pyfpdf import FPDF
+from fpdf import FPDF
 
 pdf=FPDF()
 pdf.add_page()
@@ -59,7 +59,7 @@ Finally, the document is closed and sent to the browser with [Output]. We could 
 Here is a two page example with header, footer and logo: 
 
 {{{
-from pyfpdf import FPDF
+from fpdf import FPDF
 
 class PDF(FPDF):
         def header(this):
