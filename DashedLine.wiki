@@ -1,4 +1,5 @@
 #summary Draw a dashed line
+#labels Documentation
 
 == DashedLine ==
 
