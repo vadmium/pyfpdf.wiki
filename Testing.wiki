@@ -1,27 +1,27 @@
-#Information about testing PyFPDF library.
+Information about testing PyFPDF library
 
-= Introduction =
+= Testing =
 
 This page describe test suite within PyFPDF library
 
-= Old tests =
+== Old tests ==
 
 There are old test from stone-age. It will be remove when test suite completely overfill all old tests.
 
-= Purposes =
+== Purposes ==
 
  * Cover all fixed issues
  * Reach *byte-to-byte accuracy* with all python versions (2.x and 3.x)
  * Alarm when required changes in library breaks something
 
-= Quick start =
+== Quick start ==
 
  * Goto to tests folder
  * Run `prepare2` if you will test 2.x versions
  * Run `prepare3` if you will test 3.x versions
  * Run `python runtest.py`
 
-= Structure =
+== Structure ==
 
  * cover - all new tests
  * fpdf-py2k - local copy fpdf 2.x, generated
@@ -31,6 +31,6 @@ There are old test from stone-age. It will be remove when test suite completely 
  
 Every test can be executed as standalone app.
 
-= Test template =
+== Test template ==
 
 File `tests/cover/test_template.py` contains all additional information.
