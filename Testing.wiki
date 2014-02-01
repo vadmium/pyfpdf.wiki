@@ -29,6 +29,8 @@ Local copy:
  * Run `prepare3` if you will test 3.x versions
  * Run `python runtest.py`
 
+You can specify tests and/or interpretors list with `--test` and `--interp` arguments. For detailed information see `--help`.
+
 == Structure ==
 
  * cover - all new tests
