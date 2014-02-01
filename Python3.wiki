@@ -20,6 +20,8 @@ Also, the library is unicode aware since version 1.7, so also that impact could 
 
 = Conversion Script =
 
+*IMPORTANT NOTE*: since version 1.7.2 (revision ca2968763421) the codebase has been unified, so there is no need to run any conversion script (please skip this section).
+
 In windows, you can use `py3k.bat`, that just calls `2to3.py`, install de package and runt the basic test:
 
 {{{
@@ -33,11 +35,11 @@ c:\Python32\python.exe tests\py3k.py
 
 = Status =
 
-Currently (version 1.7, August 2012) there is early experimental support for Python 3:
- * basic directives are supported (at least `add_page`, `set_font`, `ln`, `write`, `output`)
+Currently (version 1.7.2, January 2014) there is early experimental support for Python 3:
+ * most directives are supported (at least `add_page`, `set_font`, `ln`, `write`, `output`)
  * compression is not yet supported (zlib support should be rewritten)
- * ttf unicode fonts are not yet supported, use windows-1252 standards fonts
- * image support is untested (its depends also on PIL)
+ * ttf unicode fonts are not yet supported, use windows-1252 standards fonts (latin1)
+ * image support is working at least for PNG (JPG/GIF is untested, and depends also on PIL)
 
 = Example =
 
@@ -54,7 +56,7 @@ pdf.add_page()
 pdf.set_font('Arial', '', 14)  
 pdf.ln(10)
 pdf.write(5, 'hello world %s áéíóúüñ' % sys.version)
-
+pdf.image("pyfpdf/tutorial/logo.png", 50, 50)
 pdf.output('py3k.pdf','F')
 }}}
 
@@ -67,3 +69,5 @@ hello world 3.2.2 (default, Sep 4 2011, 09:51:08) [MSC v.1500 32 bit (Intel)] á
 }}}
 
 (áéíóúüñ is a latin1 test)
+
+And the FPDF logo.
