@@ -18,6 +18,8 @@ Most string/buffering methods are encapsulated in well-known places (like `_out 
 
 Also, the library is unicode aware since version 1.7, so also that impact could be mitigated.
 
+*NOTE:* Until [http://www.python.org/dev/peps/pep-0461/ PEP 461] (add % formating to bytes) is officialy accepted in python or a suitable alternative is implemented, internal formatting is done using latin1 unicode strings instead of raw bytes, as this feature is extensively used in the code and allows it to be clean and compact.
+
 = Conversion Script =
 
 *IMPORTANT NOTE*: since version 1.7.2 (revision ca2968763421) the codebase has been unified, so there is no need to run any conversion script (please skip this section).
