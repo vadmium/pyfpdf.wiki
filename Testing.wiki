@@ -1,4 +1,4 @@
-Information about testing PyFPDF library
+#summary Information about testing PyFPDF library
 
 = Testing =
 
@@ -42,6 +42,12 @@ You can specify tests and/or interpretors list with `--test` and `--interp` argu
  * old tests etc.
  
 Every test can be executed as standalone app as from `tests/cover` or from `tests/out-x.x.x` folder. 
+
+== Fonts ==
+
+Some (most) tests uses font pack http://pyfpdf.googlecode.com/files/fpdf_unicode_font_pack.zip
+
+Place .ttf files in tests/fonts folder.
 
 == Test template ==
 
