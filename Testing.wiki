@@ -25,8 +25,7 @@ Installed copy:
 Local copy:
  * Goto to tests folder
  * set PYFPDFTESTLOCAL variable
- * Run `prepare2` if you will test 2.x versions
- * Run `prepare3` if you will test 3.x versions
+ * Run `prepare_local`
  * Run `python runtest.py`
 
 You can specify tests and/or interpretors list with `--test` and `--interp` arguments. For detailed information see `--help`.
@@ -47,7 +46,7 @@ Every test can be executed as standalone app as from `tests/cover` or from `test
 
 Some (most) tests uses font pack http://pyfpdf.googlecode.com/files/fpdf_unicode_font_pack.zip
 
-Place .ttf files in tests/fonts folder.
+Place .ttf files in tests/font folder.
 
 == Test template ==
 
@@ -55,9 +54,10 @@ File `tests/cover/test_template.py` contains all additional information.
 
 Variables:
  * format - PDF, TXT
- * fn - result filename
+ * fn - result filename (if test did't produce any external file it can be omitted)
  * hash - hash when in file created in automatic test mode
  * 2to3 - use 2to3 tool (default - no)
  * python2 - this test can be used with python2 (default - yes)
  * python3 - this test can be used with python3 (default - yes)
  * pil - PIL or Pillow module is required (default - no)
+ * res - specify resource is mandatory, can be used several times
