@@ -60,4 +60,5 @@ Variables:
  * python2 - this test can be used with python2 (default - yes)
  * python3 - this test can be used with python3 (default - yes)
  * pil - PIL or Pillow module is required (default - no)
+ * platform - platform for this test (win32, linux2, etc, by default all - *)
  * res - specify resource is mandatory, can be used several times
