@@ -19,10 +19,15 @@ Imports a !TrueType, !OpenType or Type1 font and makes it available.
 
 If the file corresponding to the requested font is not found, the runtime exception _"TTF Font file not found: "_ is raised.
 
-For more information, see [Unicode] suport page.
+For more information, see [Unicode] support page.
 
 The method should be called before SetFont method is used, and the font will be available for the whole document. 
 
+*Note*: due font processing can occupy large amount of time some data are cached.
+Files created in same folder by default. This can be changed by `FPDF_CACHE_MODE` constant:
+ * 0 - (by default), store cache in the same folder as font file
+ * 1 - disable caching at all
+ * 2 - store cache files in `FPDF_CACHE_DIR` directory with cryptic names
 
 === Parameters ===
 
