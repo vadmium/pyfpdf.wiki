@@ -194,10 +194,12 @@ db.define_table("pdf_element",
     )
 }}}
 
-Warning: the fields "type", "size" and "text" are reserved words for some DB engines, so validation:
+*Warning*: the fields "type", "size" and "text" are reserved words for some DB engines, so validation:
+
 {{{
 db = DAL('sqlite://storage.sqlite',pool_size=1,check_reserved=['ALL'])
-}}} will fail. sqlite, MySQL and postgres work OK. Proposals for new naming ideas are welcomed.
+}}} 
+will fail. sqlite, MySQL and postgres work OK. Proposals for new naming ideas are welcomed.
 
 At this point you could go to web2py AppAdmin and start to define your document templates, or use import/export functions to reuse your already defined formats!
 
