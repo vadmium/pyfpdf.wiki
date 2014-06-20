@@ -29,8 +29,7 @@ Elements have the following properties (columns in a CSV, fields in a database):
  * align: text aling, 'L': left, 'R': right, 'C': center
  * text: default string, can be replaced at runtime
  * priority: Z-Order 
-
-
+ * multiline: None for single line (default), True to for multicells (multiples lines), False trims to fit exactly the space defined
 
 = How to create a template =
 
