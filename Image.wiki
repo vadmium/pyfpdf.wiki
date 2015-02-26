@@ -4,7 +4,7 @@
 == Image ==
 
 {{{
-fpdf.mage(name, x=None, y=None, w=0, h=0, type='', link='')
+fpdf.Image(filename, x=None, y=None, w=0, h=0, type='', link='')
 }}}
 
 === Description ===
