@@ -30,6 +30,8 @@ Local copy:
 
 You can specify tests and/or interpretors list with `--test` and `--interp` arguments. For detailed information see `--help`.
 
+Please note, batch operations test required minimum in library, but when you call one test directly with `python cover/text_xx.py` PDF output (if any) may differ. 
+
 == Structure ==
 
  * cover - all new tests
@@ -40,7 +42,7 @@ You can specify tests and/or interpretors list with `--test` and `--interp` argu
  * data files
  * old tests etc.
  
-Every test can be executed as standalone app as from `tests/cover` or from `tests/out-x.x.x` folder. 
+Every test can be executed as standalone app as from `tests/cover` or from `tests/out-x.x.x` folder. You can use `--downloadfonts` argument for `runtest.py`.
 
 == Fonts ==
 
