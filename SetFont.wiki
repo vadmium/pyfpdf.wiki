@@ -64,4 +64,4 @@ pdf.set_font('Times','BIU')
 
 === See also ===
 
-AddFont, SetFontSize, [Cell], MultiCell, [Write].
+AddFont, SetFontSize, [Cell], MultiCell, [Write], SetStretching.
