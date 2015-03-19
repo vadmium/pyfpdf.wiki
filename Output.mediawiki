@@ -3,9 +3,9 @@
 
 == Output ==
 
-{{{
+<pre>
 fpdf.output(name='',dest=''):
-}}}
+</pre>
 
 === Description ===
 
