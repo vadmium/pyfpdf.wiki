@@ -1,13 +1,13 @@
 #summary add a new font
 #labels Phase-Support,Featured
 
-== !AddFont ==
+## !AddFont ##
 
-{{{
+```
 fpdf.add_font(family, style='', fname='', uni=False)
-}}}
+```
 
-=== Description ===
+### Description ###
 
 Imports a !TrueType, !OpenType or Type1 font and makes it available. 
 
@@ -29,7 +29,7 @@ Files created in same folder by default. This can be changed by `FPDF_CACHE_MODE
  * 1 - disable caching at all
  * 2 - store cache files in `FPDF_CACHE_DIR` directory with cryptic names
 
-=== Parameters ===
+### Parameters ###
 
 family:
  Family font. Used as a reference for SetFont, for example: `'dejavu'`
@@ -48,16 +48,16 @@ You must _not call_ AddFont for PDF Standard Latin-1 fonts (Courier, Helvetica, 
 Calling this method with uni=False is discouraged as legacy font support is complex and deprecated.
  
 
-=== Example ===
+### Example ###
 
-{{{
+```
 # Add a Unicode free font
 pdf.add_font('DejaVu', '', 'DejaVuSansCondensed.ttf', uni=True)
 
 # Add a Unicode system font (using full path)
 pdf.add_font('sysfont', '', r"c:\WINDOWS\Fonts\arial.ttf", uni=True)
-}}}
+```
 
-=== See also ===
+### See also ###
 
 SetFont, SetFontSize, [Cell], MultiCell, [Write].
