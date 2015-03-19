@@ -5,7 +5,7 @@
 
 Let's start with the classic example: 
 
-{{{
+<code>
 from fpdf import FPDF
 
 pdf=FPDF()
@@ -13,15 +13,15 @@ pdf.add_page()
 pdf.set_font('Arial','B',16)
 pdf.cell(40,10,'Hello World!')
 pdf.output('tuto1.pdf','F')
-}}}
+</code>
 
 [http://pyfpdf.googlecode.com/hg/tutorial/tuto1.pdf Demo]
 
 After including the library file, we create an FPDF object. The [FPDF] constructor is used here with the default values: pages are in A4 portrait and the measure unit is millimeter. It could have been specified explicitly with: 
 
-{{{
+<code>
 pdf=FPDF('P','mm','A4')
-}}}
+</code>
 
 It is possible to use landscape (L), other page formats (such as Letter and Legal) and measure units (pt, cm, in). 
 
@@ -29,23 +29,23 @@ There is no page for the moment, so we have to add one with AddPage. The origin 
 
 Before we can print text, it is mandatory to select a font with SetFont, otherwise the document would be invalid. We choose Arial bold 16: 
 
-{{{
+<code>
 pdf.set_font('Arial','B',16)
-}}}
+</code>
 
 We could have specified italics with I, underlined with U or a regular font with an empty string (or any combination). Note that the font size is given in points, not millimeters (or another user unit); it is the only exception. The other standard fonts are Times, Courier, Symbol and ZapfDingbats. 
 
 We can now print a cell with [Cell]. A cell is a rectangular area, possibly framed, which contains some text. It is output at the current position. We specify its dimensions, its text (centered or aligned), if borders should be drawn, and where the current position moves after it (to the right, below or to the beginning of the next line). To add a frame, we would do this: 
 
-{{{
+<code>
 pdf.cell(40,10,'Hello World !',1)
-}}}
+</code>
 
 To add a new cell next to it with centered text and go to the next line, we would do: 
 
-{{{
+<code>
 pdf.cell(60,10,'Powered by FPDF.',0,1,'C')
-}}}
+</code>
 
 *Remark*: the line break can also be done with [Ln]. This method allows to specify in addition the height of the break. 
 
@@ -58,7 +58,7 @@ Finally, the document is closed and sent to the browser with [Output]. We could 
 
 Here is a two page example with header, footer and logo: 
 
-{{{
+<code>
 from fpdf import FPDF
 
 class PDF(FPDF):
@@ -91,7 +91,7 @@ pdf.set_font('Times','',12)
 for i in range(1,41):
         pdf.cell(0,10,'Printing line number '+str(i),0,1)
 pdf.output('tuto2.pdf','F')
-}}}
+</code>
 [http://pyfpdf.googlecode.com/hg/tutorial/tuto2.pdf Demo]
 
 This example makes use of the [Header] and [Footer] methods to process page headers and footers. They are called automatically. They already exist in the FPDF class but do nothing, therefore we have to extend the class and override them. 
@@ -107,7 +107,7 @@ Another interesting feature is used here: the automatic page breaking. As soon a
 = Line breaks and colors =
 
 Let's continue with an example which prints justified paragraphs. It also illustrates the use of colors.
-{{{
+<code>
 from fpdf import FPDF
 
 title='20000 Leagues Under the Seas'
@@ -175,7 +175,7 @@ pdf.set_author('Jules Verne')
 pdf.print_chapter(1,'A RUNAWAY REEF','20k_c1.txt')
 pdf.print_chapter(2,'THE PROS AND CONS','20k_c2.txt')
 pdf.output('tuto3.pdf','F')
-}}}
+</code>
 [http://pyfpdf.googlecode.com/hg/tutorial/tuto3.pdf Demo]
 
 The GetStringWidth method allows to determine the length of a string in the current font, which is used here to calculate the position and the width of the frame surrounding the title. Then colors are set (via SetDrawColor, SetFillColor and SetTextColor) and the thickness of the line is set to 1 mm (against 0.2 by default) with SetLineWidth. Finally, we output the cell (the last parameter to true indicates that the background must be filled). 
@@ -188,15 +188,15 @@ Two document properties are defined: the title (SetTitle) and the author (SetAut
 
 Previously, to import the object you should use the pyfpdf package:
 
-{{{
+<code>
 from pyfpdf import FPDF
-}}}
+</code>
 
 After version 1.7, to import it you should use the fpdf package:
 
-{{{
+<code>
 from fpdf import FPDF
-}}}
+</code>
 
 
 
